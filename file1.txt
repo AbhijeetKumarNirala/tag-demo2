@@ -1,3 +1,4 @@
 this is my  project versionadded feature
 bugfix
 finalized feature
+final changes for v2
